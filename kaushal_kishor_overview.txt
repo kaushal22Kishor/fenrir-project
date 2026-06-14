@@ -1,0 +1,47 @@
+Fenrir Project – Online Gaming Website
+Overview
+========================================
+
+Fenrir is a direct-to-consumer online gaming platform that offers a curated library
+of PC, console, and mobile games alongside in-game items, season passes, digital
+gift cards, and gaming merchandise bundles through its website and dedicated mobile
+app. After completing its first full year of operations in 2025, the founding team
+wants to understand how the platform actually performed before planning the next
+quarter — but all their data sits in a single messy order and session export.
+
+This project takes that one raw file covering January to December 2025, cleans it
+into a trustworthy dataset, computes the metrics that matter, and turns the year
+into something the founders can read at a glance through a set of charts, an
+interactive dashboard, and a concise written report. The audience is non-technical,
+so clarity beats complexity at every step.
+
+All work is delivered as digital files; no live application or new data collection
+is involved. The analyst works entirely from the supplied raw CSV and produces nine
+files across four parts:
+
+  Part 1 – Data Cleaning
+  Remove duplicate orders, standardise mixed date formats to ISO (YYYY-MM-DD),
+  collapse inconsistent player-type labels to "New" and "Returning", and recompute
+  any blank order totals — keeping all twelve months intact.
+
+  Part 2 – Analysis Workbook
+  Built on the cleaned data, the workbook holds a KPI summary (revenue, orders,
+  average order value, returning-player rate, subscription share), supporting pivot
+  tables, a data dictionary, and a single interactive dashboard sheet with at least
+  one slicer or filter.
+
+  Part 3 – Exported Charts
+  Six PNG charts covering monthly revenue trend, category revenue, New vs Returning
+  players, regional revenue, channel split, and top products — all styled in the
+  Fenrir brand palette (deep navy, electric purple, neon green).
+
+  Part 4 – Insights Report
+  A two-to-three page written report naming the top revenue months and leading
+  product category, closing with at least three data-backed recommendations for the
+  next quarter.
+
+Platform          : Web + Mobile App
+Reporting Period  : January 2025 – December 2025
+Primary Audience  : Non-technical founders and stakeholders
+Deliverable Format: Digital files only (CSV, XLSX, PNG, PDF)
+Total Output Files: 9 files across 4 parts

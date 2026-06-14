@@ -1,0 +1,86 @@
+Fenrir Project – Online Gaming Website
+Rubrics & Acceptance Criteria
+========================================
+
+Each criterion below is a binary pass/fail check.
+A submission is COMPLETE only if ALL criteria are met.
+
+----------------------------------------
+PART 1 – DATA CLEANING
+----------------------------------------
+
+1.  [ ] The cleaned dataset file Fenrir_Data_CleanedOrders_v1.csv is present.
+2.  [ ] No duplicate order_id values exist in the cleaned dataset.
+3.  [ ] Every order_date value uses the format YYYY-MM-DD.
+4.  [ ] The player_type column contains only "New" and "Returning".
+5.  [ ] No total_amount value is blank in the cleaned dataset.
+6.  [ ] The cleaned dataset includes records from all twelve months of 2025.
+7.  [ ] The cleaned dataset preserves all original column headers.
+8.  [ ] The cleaned dataset is provided as a CSV file.
+
+----------------------------------------
+PART 2 – ANALYSIS WORKBOOK
+----------------------------------------
+
+9.  [ ] The workbook file Fenrir_Analysis_Workbook_v1.xlsx is present.
+10. [ ] The workbook opens without file corruption or errors.
+11. [ ] The workbook contains a KPI Summary sheet.
+12. [ ] The KPI Summary reports Total Revenue.
+13. [ ] The KPI Summary reports Total Orders.
+14. [ ] The KPI Summary reports Average Order Value.
+15. [ ] The KPI Summary reports Returning Player Rate.
+16. [ ] The KPI Summary reports Subscription Order Share.
+17. [ ] The workbook contains a pivot table summarising revenue by category.
+18. [ ] The workbook contains a pivot table summarising revenue by month.
+19. [ ] The workbook contains a Data Dictionary sheet.
+20. [ ] The workbook contains a Dashboard sheet.
+21. [ ] The Dashboard includes at least one working slicer or filter.
+
+----------------------------------------
+PART 3 – CHART EXPORTS
+----------------------------------------
+
+22. [ ] Exactly six chart PNG files are provided.
+23. [ ] The Monthly Revenue Trend chart is present (chart_monthly_revenue.png).
+24. [ ] The Revenue by Category chart is present (chart_revenue_by_category.png).
+25. [ ] The New vs Returning chart is present (chart_new_vs_returning.png).
+26. [ ] The Revenue by Region chart is present (chart_revenue_by_region.png).
+27. [ ] The Channel Split chart is present (chart_channel_split.png).
+28. [ ] The Top Products chart is present (chart_top_products.png).
+29. [ ] All charts follow the Fenrir brand colour palette.
+30. [ ] All charts include a title, labelled axes, and legend where applicable.
+
+----------------------------------------
+PART 4 – INSIGHTS REPORT
+----------------------------------------
+
+31. [ ] The report file Fenrir_Insights_Report_v1.pdf is present.
+32. [ ] The report is 2–3 pages in length.
+33. [ ] The report is written in clear, non-technical language.
+34. [ ] The report names the top two revenue months.
+35. [ ] The report names the leading product category.
+36. [ ] The report includes at least three data-backed recommendations.
+
+----------------------------------------
+SUBMISSION & REPOSITORY
+----------------------------------------
+
+37. [ ] All six required project files are present in the submission folder.
+38. [ ] The folder is named in the format first_last (e.g., kaushal_kishor).
+39. [ ] File names exactly match the required naming conventions.
+40. [ ] All required file formats are followed (CSV, XLSX, PNG, PDF, TXT, MD).
+41. [ ] The GitHub repository is publicly accessible.
+42. [ ] The submission form has been completed with the repository link.
+
+----------------------------------------
+SCORING GUIDE
+----------------------------------------
+
+  42 / 42 criteria passed  →  Complete (Full Marks)
+  36–41 criteria passed    →  Nearly Complete (minor fixes required)
+  25–35 criteria passed    →  Partial Submission (significant gaps)
+  Below 25 criteria passed →  Incomplete (resubmission required)
+
+Note: Criteria 1, 9, 22, 31, 37, and 41 are MANDATORY GATES.
+      Failing any one of these six automatically results in an Incomplete,
+      regardless of how many other criteria are met.

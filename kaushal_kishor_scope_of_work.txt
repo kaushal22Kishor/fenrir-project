@@ -1,0 +1,104 @@
+Fenrir Project – Online Gaming Website
+Scope of Work
+========================================
+
+PROJECT SUMMARY
+---------------
+This scope covers the end-to-end data analysis engagement for the Fenrir online
+gaming platform. The analyst will take a single raw order export (CSV) covering
+the full 2025 calendar year and deliver a cleaned dataset, an analysis workbook,
+six charts, and a written insights report. All deliverables are static digital
+files; no live infrastructure, APIs, or ongoing data pipelines are in scope.
+
+
+IN SCOPE
+--------
+1. Data Cleaning (Part 1)
+   - Identify and remove duplicate order_id records.
+   - Standardise all date values in the order_date column to ISO format YYYY-MM-DD.
+   - Normalise the player_type column so it contains only the values "New" and
+     "Returning" (collapse variations such as "new", "NEW", "returning customer",
+     "loyal", etc.).
+   - Recompute and fill any blank or null total_amount values using available
+     unit_price and quantity columns where present.
+   - Confirm that all twelve months (Jan–Dec 2025) are represented in the output.
+   - Preserve all original column headers in the cleaned file.
+   - Export the cleaned dataset as: Fenrir_Data_CleanedOrders_v1.csv
+
+2. Analysis Workbook (Part 2)
+   - Build an Excel workbook (XLSX) on top of the cleaned CSV.
+   - KPI Summary sheet: Total Revenue, Total Orders, Average Order Value,
+     Returning Player Rate, Subscription Order Share.
+   - Pivot Table 1: Revenue by product category.
+   - Pivot Table 2: Revenue by month.
+   - Data Dictionary sheet: define every column in the cleaned dataset.
+   - Dashboard sheet: visualise key KPIs with at least one working slicer or
+     filter (e.g., by month, region, or category).
+   - Export as: Fenrir_Analysis_Workbook_v1.xlsx
+
+3. Chart Exports (Part 3)
+   - Produce exactly six charts, each exported as an individual PNG file.
+   - Required charts:
+       a. Monthly Revenue Trend (line or bar chart, Jan–Dec 2025)
+       b. Revenue by Category (bar or pie chart)
+       c. New vs Returning Players (stacked bar or donut chart)
+       d. Revenue by Region (bar or map chart)
+       e. Channel Split – Web vs Mobile App (donut or bar chart)
+       f. Top 10 Products by Revenue (horizontal bar chart)
+   - All charts must follow the Fenrir brand palette:
+       Primary   : Deep Navy   (#0D1B2A)
+       Accent 1  : Electric Purple (#7B2FBE)
+       Accent 2  : Neon Green  (#39FF14)
+       Background: Dark Charcoal (#1C1C2E)
+   - Charts must include titles, labelled axes, and a legend where applicable.
+
+4. Insights Report (Part 4)
+   - Write a two-to-three page PDF report (non-technical language).
+   - Must identify: top two revenue months, leading product category,
+     best-performing region, and dominant sales channel.
+   - Must include at least three data-backed recommendations for Q1 2026.
+   - Export as: Fenrir_Insights_Report_v1.pdf
+
+
+OUT OF SCOPE
+------------
+- Building or deploying any live web or mobile application.
+- Collecting new data or integrating external data sources.
+- Real-time dashboards or hosted BI tools (Tableau, Power BI cloud, etc.).
+- Predictive modelling or machine learning.
+- Database design or ETL pipeline development.
+- Any work beyond the 2025 calendar year data.
+
+
+DELIVERABLES SUMMARY
+--------------------
+No.  File Name                          Format   Part
+---  ---------------------------------  -------  ------
+1    Fenrir_Data_CleanedOrders_v1.csv   CSV      Part 1
+2    Fenrir_Analysis_Workbook_v1.xlsx   XLSX     Part 2
+3    chart_monthly_revenue.png          PNG      Part 3
+4    chart_revenue_by_category.png      PNG      Part 3
+5    chart_new_vs_returning.png         PNG      Part 3
+6    chart_revenue_by_region.png        PNG      Part 3
+7    chart_channel_split.png            PNG      Part 3
+8    chart_top_products.png             PNG      Part 3
+9    Fenrir_Insights_Report_v1.pdf      PDF      Part 4
+
+
+ASSUMPTIONS
+-----------
+- The raw CSV will be supplied by the client before work begins.
+- All monetary values in the raw file are in INR (Indian Rupee).
+- "Subscription" orders are identifiable by an order_type or product_type column
+  containing the word "subscription" (case-insensitive).
+- Regions are pre-labelled in the raw data; no geocoding is required.
+- The analyst has access to Microsoft Excel or a compatible XLSX editor.
+
+
+TIMELINE (SUGGESTED)
+--------------------
+Day 1–2  : Data cleaning and validation → deliver Part 1
+Day 3–4  : Workbook build and pivot tables → deliver Part 2
+Day 5    : Chart creation and export → deliver Part 3
+Day 6–7  : Insights report writing and review → deliver Part 4
+Day 8    : Final QA, folder packaging, GitHub upload, form submission
